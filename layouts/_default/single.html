@@ -1,0 +1,12 @@
+{{ define "main" }}
+<article>
+  <h1>{{ .Title }}</h1>
+  {{ if or (eq .Section "posts") (eq .Section "wiki") }}
+    <p class="meta">
+      <time>{{ .Date.Format "2006-01-02" }}</time>
+      {{ with .Params.tags }} · {{ delimit . ", " }}{{ end }}
+    </p>
+  {{ end }}
+  {{ .Content }}
+</article>
+{{ end }}

@@ -10,7 +10,3 @@ title: "Projects"
 | VST plugin | C++ / JUCE | Đang học nền tảng |
 
 _Thêm link GitHub cho từng dự án khi sẵn sàng._
-
-## Trang cũ
-
-- [Trang web cũ (bài tập HTML/CSS/JS)](/old/index.html)

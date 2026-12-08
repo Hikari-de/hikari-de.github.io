@@ -1,9 +1,9 @@
 baseURL = 'https://hikari-de.github.io/'
 languageCode = 'en'
-title = "TM"
+title = "Hikari"
 
 [params]
-  author = 'Tsunone Mira'
+  author = 'Hikari'
   description = 'Notes, projects and milestones'
   credits = "Avatar: Tachibana Kanade, *Angel Beats!* ©VisualArt's/Key/Angel Beats! Project · Banner: Tomori Nao, *Charlotte* ©VisualArt's/Key/Charlotte Project"
 
@@ -16,18 +16,14 @@ title = "TM"
   pageRef = '/about'
   weight = 2
 [[menus.main]]
-  name = 'Now'
-  pageRef = '/now'
-  weight = 3
-[[menus.main]]
   name = 'Posts'
   pageRef = '/posts'
-  weight = 4
+  weight = 3
 [[menus.main]]
   name = 'Wiki'
   pageRef = '/wiki'
-  weight = 5
+  weight = 4
 [[menus.main]]
   name = 'Projects'
   pageRef = '/projects'
-  weight = 6
+  weight = 5

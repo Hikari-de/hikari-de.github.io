@@ -4,7 +4,7 @@ title: "About"
 
 ## Myself
 
-I'm Tsunone Mira, just a normal student like programming, watching anime, reading novel, listening to music, playing piano, cooking, enjoying art and sleeping.
+I'm Hikari, just a normal student like programming, watching anime, reading novel, listening to music, playing piano, cooking, enjoying art and sleeping.
 
 ## Programming Language
 

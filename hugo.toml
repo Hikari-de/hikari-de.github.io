@@ -5,8 +5,7 @@ title = "Hikari"
 [params]
   author = 'Hikari'
   description = 'Notes, projects and milestones'
-  credits = "Avatar: Tachibana Kanade, ©VisualArt's/ Key / Angel Beats!
-  Banner: Tomori Nao, ©VisualArt's / Key / Charlotte"
+  credits = "Avatar: Tachibana Kanade, ©VisualArt's/ Key / Angel Beats! . Banner: Tomori Nao, ©VisualArt's / Key / Charlotte"
 
 [[menus.main]]
   name = 'Home'

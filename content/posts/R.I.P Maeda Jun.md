@@ -6,8 +6,11 @@ date: 2026-12-08
 Today, Visual Arts/Key announced that **Jun Maeda (麻枝准)** passed away
 on November 28, 2026, after battling pharyngeal cancer. He was 51 years old.
 
+{{< x user="key_official" id="2130210789118386373" >}}
+
 In October, he chose to forgo aggressive treatment so he could spend
 his remaining strength on what he loved most: creating.
+~
 
 ## The Legacy He Left Behind
 
@@ -62,6 +65,10 @@ More than anything, I sincerely hope that future generations of anime and visual
 Perhaps that is what makes his legacy so precious. His stories may have reached their endings, but the feelings, memories, and lessons they left within us will continue to live on.
 
 **His stories and songs have become a part of my life, and a part of who I am.**
+
+*My Soul, Your Beats!* (Lia), lyrics and music by Jun Maeda:
+
+{{< youtube al6Z7Z_fN-k >}}
 
 Sources:
 [Key official announcement](https://x.com/key_official/status/2130210789118386373) ·

@@ -9,8 +9,7 @@ on November 28, 2026, after battling pharyngeal cancer. He was 51 years old.
 {{< x user="key_official" id="2130210789118386373" >}}
 
 In October, he chose to forgo aggressive treatment so he could spend
-his remaining strength on what he loved most: creating.
-~
+his remaining strength on what he loved most: Creating.
 
 ## The Legacy He Left Behind
 

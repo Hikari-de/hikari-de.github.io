@@ -1,13 +1,9 @@
 {{ define "main" }}
-<section class="intro">
-  {{ .Content }}
+<section class="dialogue">
+  {{ with site.Params.author }}<div class="nameplate">{{ . }}</div>{{ end }}
+  <div class="dialogue-text">{{ .Content }}</div>
+  <span class="next">▼</span>
 </section>
-<h2>Latest posts</h2>
-<ul class="post-list">
-  {{ range first 5 (where site.RegularPages "Section" "posts") }}
-    <li><time>{{ .Date.Format "2006-01-02" }}</time><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
-  {{ else }}
-    <li>No posts yet.</li>
-  {{ end }}
-</ul>
+<h2 class="section-title">Latest posts</h2>
+{{ partial "post-list.html" (first 5 (where site.RegularPages "Section" "posts")) }}
 {{ end }}

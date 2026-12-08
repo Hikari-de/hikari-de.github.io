@@ -1,3 +1,4 @@
 <footer class="site-footer">
   <p>© {{ now.Year }} {{ site.Params.author }} · Built with <a href="https://gohugo.io/">Hugo</a> · <a href="{{ "index.xml" | relURL }}">RSS</a></p>
+  {{ with site.Params.credits }}<p class="credits">{{ . | markdownify }}</p>{{ end }}
 </footer>

@@ -5,6 +5,7 @@ title = "TM"
 [params]
   author = 'Tsunone Mira'
   description = 'Notes, projects and milestones'
+  credits = "Avatar: Tachibana Kanade, *Angel Beats!* ©VisualArt's/Key/Angel Beats! Project · Banner: Tomori Nao, *Charlotte* ©VisualArt's/Key/Charlotte Project"
 
 [[menus.main]]
   name = 'Home'

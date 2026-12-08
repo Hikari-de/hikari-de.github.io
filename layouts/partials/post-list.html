@@ -1,0 +1,13 @@
+<ul class="post-cards">
+  {{ range . }}
+    <li>
+      <a href="{{ .RelPermalink }}">
+        <time>{{ .Date.Format "2006-01-02" }}</time>
+        <span class="post-title">{{ .Title }}</span>
+        {{ with .Params.tags }}<span class="tags">{{ range . }}<span>#{{ . }}</span>{{ end }}</span>{{ end }}
+      </a>
+    </li>
+  {{ else }}
+    <li class="empty">Nothing here yet.</li>
+  {{ end }}
+</ul>

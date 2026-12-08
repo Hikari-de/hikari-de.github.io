@@ -2,4 +2,4 @@
 title: "Wiki"
 ---
 
-Kho ghi chú kiến thức của mình.
+Where i notice my knowledge!

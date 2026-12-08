@@ -1,6 +1,21 @@
 <header class="site-header">
-  <a class="site-title" href="{{ "/" | relURL }}">{{ site.Title }}</a>
-  <nav>
+  {{ if fileExists "static/images/banner.jpg" }}<div class="banner has-image" style="background-image: url('{{ "images/banner.jpg" | relURL }}')">{{ else }}<div class="banner">{{ end }}
+    <span class="petal p1"></span><span class="petal p2"></span><span class="petal p3"></span><span class="petal p4"></span><span class="petal p5"></span>
+  </div>
+  <div class="profile">
+    <a class="avatar" href="{{ "/" | relURL }}">
+      {{ if fileExists "static/images/avatar.png" }}
+        <img src="{{ "images/avatar.png" | relURL }}" alt="{{ site.Params.author }}">
+      {{ else }}
+        <span>{{ with site.Params.author }}{{ substr . 0 1 }}{{ end }}</span>
+      {{ end }}
+    </a>
+    <div class="identity">
+      <a class="site-title" href="{{ "/" | relURL }}">{{ site.Title }}</a>
+      {{ with site.Params.description }}<p class="tagline">{{ . }}</p>{{ end }}
+    </div>
+  </div>
+  <nav class="menu">
     {{ range site.Menus.main }}
       <a href="{{ .URL }}"{{ if or ($.IsMenuCurrent "main" .) ($.HasMenuCurrent "main" .) }} class="active"{{ end }}>{{ .Name }}</a>
     {{ end }}
